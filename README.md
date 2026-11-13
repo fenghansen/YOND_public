@@ -1,13 +1,18 @@
 # You Only Need a Denoiser  
+[![IEEE TPAMI](https://img.shields.io/badge/IEEE_TPAMI-2026-green)](https://ieeexplore.ieee.org/document/11703893)
 [![arXiv](https://img.shields.io/badge/arXiv-2506.03645-b31b1b.svg)](https://arxiv.org/abs/2506.03645)
 [![Hugging Face Spaces](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Spaces-orange)](https://huggingface.co/spaces/hansen97/YOND)
 [![中文简介](https://img.shields.io/badge/中文简介-VMCL-0078d4)](https://vmcl-isp.site/t/topic/201)
 
-The official implementation of *"[YOND: Practical Blind Raw Image Denoising Free from Camera-Specific Data Dependency](https://arxiv.org/abs/2506.03645)"*  
+The official implementation of *"[YOND: Practical Blind Raw Image Denoising Free from Camera-Specific Data Dependency](https://ieeexplore.ieee.org/document/11703893)"* (IEEE TPAMI 2026).
+
+## 🎉 News
+* **(2026.09.22)** 🎉 Our paper was published online in *IEEE Transactions on Pattern Analysis and Machine Intelligence* (TPAMI 2026).
+
 ## Notes  
 1. **Code Availability**  
    - YOND's core modules (CNE & EM-VST) have been **temporarily obfuscated with PyArmor** to comply with recent laboratory confidentiality regulations.  
-   - You can still **run inference**, but the source code will remain encrypted **until the paper is officially accepted**.  
+   - The current release supports **inference** with these encrypted modules.
 
 2. **Try YOND Online – No Installation Needed**
    - Upload your own noisy raw images and let YOND denoise them with our Hugging Face Spaces demo, powered by the ZeroGPU grant.  
@@ -57,11 +62,13 @@ python YOND_LRID.py -f runfiles/YOND/LRID_simple+full_pre_grumix.yml -m evaltest
 ## 🏷️ Citation
 If you find our code helpful in your research or work please cite our paper.
 ```bibtex
-@article{feng2025yond,
+@article{feng2026yond,
   title={YOND: Practical Blind Raw Image Denoising Free from Camera-Specific Data Dependency},
   author={Feng, Hansen and Wang, Lizhi and Huang, Yiqi and Li, Tong and Zhu, Lin and Huang, Hua},
-  journal={arXiv preprint arXiv:2506.03645},
-  year={2025}
+  journal={IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  year={2026},
+  pages={1--17},
+  doi={10.1109/TPAMI.2026.3736494}
 }
 ```
 
